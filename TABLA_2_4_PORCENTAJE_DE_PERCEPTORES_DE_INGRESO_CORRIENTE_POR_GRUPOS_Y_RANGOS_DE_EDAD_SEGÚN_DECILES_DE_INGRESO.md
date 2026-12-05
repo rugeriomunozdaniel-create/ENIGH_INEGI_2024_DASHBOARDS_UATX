@@ -8,7 +8,7 @@ PORCENTAJE DE PERCEPTORES DE INGRESO CORRIENTE POR GRUPOS Y RANGOS DE EDAD SEGÚ
 #### 🛠️ Step-by-Step Data Pipeline & Analytical Process
 
 1. **INEGI Source Table Selection:**
-   * Downloaded raw data table: ![PORCENTAJE DE PERCEPTORES DE INGRESO CORRIENTE POR GRUPOS Y RANGOS DE EDAD SEGÚN DECILES DE INGRESO](docs/screenshots/Perceptores_ingreso_corriente_deciles_original.JTG.png)
+   * Downloaded raw data table: ![PORCENTAJE DE PERCEPTORES DE INGRESO CORRIENTE POR GRUPOS Y RANGOS DE EDAD SEGÚN DECILES DE INGRESO](Perceptores_ingreso_corriente_deciles_original.JTG.jpeg)
 
 2. **Variable Identification (Dimensions vs. Metrics):**
    * **`Decil de Ingreso` (*Cualitativa / Dimensión*):** Clasificación ordinal de los hogares o perceptores en deciles de ingreso (del 1 al 10).
@@ -20,7 +20,7 @@ PORCENTAJE DE PERCEPTORES DE INGRESO CORRIENTE POR GRUPOS Y RANGOS DE EDAD SEGÚ
    * Transformed the original matrix table into a normalized flat structure (*Tidy Data*) in Google Sheets, removing multi-row header overlays and total/subtotal rows to prevent double counting, keeping text dimensions in text format and numerical metrics in numeric format.
 
    ##### Normalized Dataset Preview:
-   ![Tidy Data Screenshot](docs/screenshots/Perceptores_ingreso_corriente_deciles_tidy.JTG.png)
+   ![Tidy Data Screenshot](Perceptores_ingreso_corriente_deciles_tidy.JTG.jpeg)
 
 4. **BI Connection:**
    * Connected the normalized Google Sheet (`Ejemplo datos ordenados`) to Looker Studio as a live data source, verifying that dimensions (`Decil de Ingreso`, `Rango de Edad`, `Grupo de Género`) were set as text and `Porcentaje (%)` as a numeric metric.
@@ -32,4 +32,4 @@ PORCENTAJE DE PERCEPTORES DE INGRESO CORRIENTE POR GRUPOS Y RANGOS DE EDAD SEGÚ
    * **Controles / filtros desplegables:** Permiten filtrar dinámicamente por `Decil de Ingreso`, `Rango de Edad` y `Grupo de Género` para explorar segmentos específicos del tabulado.
 
    ##### Final Dashboard Preview:
-   ![Dashboard Screenshot](docs/screenshots/Perceptores_ingreso_corriente_deciles_dashboard.JTG.png)
+   ![Dashboard Screenshot](Perceptores_ingreso_corriente_deciles_dashboard.JTG.jpeg)
